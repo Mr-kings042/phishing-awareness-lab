@@ -1,0 +1,20 @@
+{
+  "organization": "Eselsa Technologies (fictional)",
+  "scenarios": [
+    {"id": "S1", "name": "IT password expiry", "is_phish": true, "difficulty": "easy",
+     "technique": "Credential phishing: authority + urgency",
+     "indicators": ["lookalike sender domain", "generic greeting", "urgent deadline", "link text does not match destination", "asks you to sign in through a link"]},
+    {"id": "S2", "name": "HR policy document", "is_phish": true, "difficulty": "medium",
+     "technique": "Targeted pretext with personalisation",
+     "indicators": ["sender domain slightly different from the real one", "unexpected document request", "link text does not match destination", "pressure to act before a deadline"]},
+    {"id": "S3", "name": "Executive gift card request", "is_phish": true, "difficulty": "medium",
+     "technique": "Business email compromise: authority + secrecy",
+     "indicators": ["sender display name matches an executive but address does not", "request for secrecy", "unusual payment method (gift cards)", "reply-to differs from sender", "no way to verify in the message"]},
+    {"id": "S4", "name": "Parcel notice with QR code", "is_phish": true, "difficulty": "hard",
+     "technique": "Quishing: curiosity + QR code",
+     "indicators": ["unexpected delivery", "QR code instead of a visible link", "vague details", "unfamiliar sender domain"]},
+    {"id": "S5", "name": "Genuine training reminder (control)", "is_phish": false, "difficulty": "control",
+     "technique": "Legitimate email: tests over-reporting (false positives)",
+     "indicators": []}
+  ]
+}
